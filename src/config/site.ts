@@ -5,6 +5,8 @@ export const siteConfig = {
 
   title: "Himanshu Pandey | AI & Full Stack Developer",
 
+  url: "https://himanshup3002.vercel.app",
+
   description:
     "Personal portfolio of Himanshu Pandey, a Computer Engineering student and aspiring AI and Full Stack Developer building intelligent digital experiences.",
 

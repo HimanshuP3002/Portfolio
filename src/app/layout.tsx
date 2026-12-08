@@ -1,7 +1,8 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Inter, Space_Grotesk, JetBrains_Mono } from "next/font/google";
 
 import { siteConfig } from "@/config/site";
+import { seoConfig } from "@/config/seo";
 import Navbar from "@/components/layout/Navbar";
 import ScrollProgress from "@/components/animations/ScrollProgress";
 import MotionProvider from "@/components/providers/MotionProvider";
@@ -30,35 +31,51 @@ const jetBrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(siteConfig.url),
+
   title: {
-    default: siteConfig.title,
-    template: "%s | Himanshu Pandey",
+    default: seoConfig.defaultTitle,
+    template: seoConfig.titleTemplate,
   },
 
-  description: siteConfig.description,
+  description: seoConfig.description,
+
+  applicationName: "Himanshu Pandey Portfolio",
 
   keywords: [...siteConfig.keywords],
 
   authors: [
     {
       name: siteConfig.name,
-      url: siteConfig.github,
+      url: siteConfig.url,
     },
   ],
 
   creator: siteConfig.name,
 
+  publisher: siteConfig.name,
+
+  category: "Technology",
+
   robots: {
     index: true,
     follow: true,
+
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
   },
 
   openGraph: {
-    title: siteConfig.title,
-    description: siteConfig.description,
     type: "website",
     locale: siteConfig.locale,
     siteName: siteConfig.name,
+    title: siteConfig.title,
+    description: siteConfig.description,
   },
 
   twitter: {
@@ -66,6 +83,21 @@ export const metadata: Metadata = {
     title: siteConfig.title,
     description: siteConfig.description,
   },
+
+  verification: {
+    google: seoConfig.googleVerification,
+  },
+
+  formatDetection: {
+    telephone: false,
+  },
+};
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  themeColor: "#080B14",
+  colorScheme: "dark",
 };
 
 export default function RootLayout({

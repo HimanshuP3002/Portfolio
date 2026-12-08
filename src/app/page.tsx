@@ -1,5 +1,8 @@
 
 import { Suspense } from "react";
+import type { Metadata } from "next";
+
+import { siteConfig } from "@/config/site";
 
 import Hero from "@/components/sections/Hero";
 import About from "@/components/sections/About";
@@ -12,6 +15,12 @@ import Contact from "@/components/sections/Contact";
 import GitHubActivity from "@/components/github/GitHubActivity";
 
 import GitHubSkeleton from "@/components/github/GitHubSkeleton";
+
+export const metadata: Metadata = {
+  alternates: {
+    canonical: siteConfig.url,
+  },
+};
 
 export default function Home() {
   return (

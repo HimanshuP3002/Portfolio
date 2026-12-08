@@ -1,6 +1,10 @@
 import { siteConfig } from "@/config/site";
 
 export const seoConfig = {
+    defaultTitle: siteConfig.title,
+    titleTemplate: `%s | ${siteConfig.name}`,
+    googleVerification: undefined,
+
     title: {
         default: siteConfig.title,
         template: `%s | ${siteConfig.name}`,
