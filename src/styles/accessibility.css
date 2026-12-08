@@ -1,0 +1,68 @@
+/* Accessible keyboard focus */
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+/* Accessible skip navigation */
+
+.skip-link {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  z-index: 9999;
+  padding: 12px 20px;
+  border-radius: 10px;
+  background: var(--foreground);
+  color: var(--background);
+  font-weight: 600;
+  transform: translateY(-200%);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+/* Reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-float,
+  .animate-glow,
+  .animate-fade-in {
+    animation: none !important;
+  }
+
+  .glass-card,
+  .footer-social,
+  .footer-tech,
+  .footer-link {
+    transition: none;
+  }
+}
+
+/* Windows high contrast mode */
+
+@media (forced-colors: active) {
+  :focus-visible {
+    outline: 2px solid Highlight;
+  }
+
+  button,
+  input,
+  textarea,
+  select {
+    border: 1px solid ButtonText;
+  }
+}
+
+/* Accessible text selection */
+
+::selection {
+  background: #1d4ed8;
+  color: #ffffff;
+}

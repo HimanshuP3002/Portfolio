@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 100 100"
+    fill="none">
+    <defs>
+        <linearGradient id="brand"
+            x1="0" y1="0"
+            x2="100" y2="100"
+            gradientUnits="userSpaceOnUse">
+            <stop stop-color="#22D3EE" />
+            <stop offset="0.5" stop-color="#3B82F6" />
+            <stop offset="1" stop-color="#8B5CF6" />
+        </linearGradient>
+    </defs>
+
+    <path d="M14 20H27V44H43V20H56V80H43V57H27V80H14Z"
+        fill="url(#brand)" />
+
+    <path d="M61 20H77C97 20 97 56 77 56H73V80H61Z
+           M73 32V44H77C84 44 84 32 77 32Z"
+        fill="url(#brand)"
+        fill-rule="evenodd" />
+</svg>

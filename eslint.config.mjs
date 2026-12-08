@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Local modernization hooks are already ignored by Git.
+    ".github/modernize/.runtime/agent-hooks/",
   ]),
 ]);
 

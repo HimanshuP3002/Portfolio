@@ -1,0 +1,19 @@
+[1208/095835.743:ERROR:gpu\command_buffer\service\gl_utils.cc:431] [.WebGL-0x490402255c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1208/095840.395:ERROR:gpu\command_buffer\service\gl_utils.cc:431] [.WebGL-0x3d8c0133c600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1208/095841.075:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x3d8c0224bc00] GL_INVALID_OPERATION: glTexImage2DRobustANGLE: Texture is immutable.
+[1208/095841.444:ERROR:gpu\command_buffer\service\gl_utils.cc:431] [.WebGL-0x3d8c0224bc00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1208/095842.426:ERROR:gpu\command_buffer\service\gl_utils.cc:431] [.WebGL-0x3d8c0224bc00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1208/095842.606:ERROR:gpu\command_buffer\service\gl_utils.cc:431] [.WebGL-0x3d8c0224bc00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+[1208/101111.278:ERROR:gpu\command_buffer\service\gl_utils.cc:431] [.WebGL-0x5da402542800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1208/101112.173:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x5da40253c200] GL_INVALID_OPERATION: glTexImage2DRobustANGLE: Texture is immutable.
+[1208/101112.427:ERROR:gpu\command_buffer\service\gl_utils.cc:431] [.WebGL-0x5da40253c200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1208/101115.319:ERROR:gpu\command_buffer\service\gl_utils.cc:431] [.WebGL-0xcd402011400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1208/101116.088:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0xcd400d9f600] GL_INVALID_OPERATION: glTexImage2DRobustANGLE: Texture is immutable.
+[1208/101116.526:ERROR:gpu\command_buffer\service\gl_utils.cc:431] [.WebGL-0xcd400d9f600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1208/101117.214:ERROR:gpu\command_buffer\service\gl_utils.cc:431] [.WebGL-0xcd400d9f600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1208/101117.387:ERROR:gpu\command_buffer\service\gl_utils.cc:431] [.WebGL-0xcd400d9f600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+[1208/101131.931:ERROR:gpu\command_buffer\service\gl_utils.cc:431] [.WebGL-0xa4c01e93800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1208/101147.506:ERROR:gpu\command_buffer\service\gl_utils.cc:431] [.WebGL-0x1e5401539800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1208/101148.162:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x1e5401539200] GL_INVALID_OPERATION: glTexImage2DRobustANGLE: Texture is immutable.
+[1208/101148.550:ERROR:gpu\command_buffer\service\gl_utils.cc:431] [.WebGL-0x1e5401539200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1208/101149.513:ERROR:gpu\command_buffer\service\gl_utils.cc:431] [.WebGL-0x1e5401539200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
